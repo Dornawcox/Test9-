@@ -1,0 +1,986 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>OpenTEAM — Open Technology Ecosystem for Agricultural Management</title>
+  <meta name="description" content="OpenTEAM is a collaborative ecosystem of open-source tools, data practices, and community convenings that help farmers, ranchers, and land stewards manage land regeneratively." />
+
+  <meta property="og:title" content="OpenTEAM" />
+  <meta property="og:description" content="Open Technology Ecosystem for Agricultural Management" />
+  <meta property="og:image" content="assets/bg_malawi.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;600;700&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,400&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- OEDP-inspired: sticky header + over-left drawer -->
+  <header class="nav-shell" role="banner">
+    <button class="menu-button" id="menuButton" aria-controls="drawer" aria-expanded="false">
+      <span class="menu-icon" aria-hidden="true"><span></span></span>
+      <span class="menu-label">MENU</span>
+    </button>
+
+    <div class="nav-title">
+      <div class="nav-title-text">Open Technology Ecosystem for Agricultural Management</div>
+    </div>
+
+    <div class="nav-logo" aria-hidden="true">
+      <img src="assets/openteam_logo.svg" alt="" />
+    </div>
+  </header>
+
+  <aside class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer-inner">
+      <div class="drawer-top">
+        <div class="drawer-mark">
+          <img src="assets/openteam_logo.svg" alt="OpenTEAM logo" />
+        </div>
+        <div class="drawer-vertical">OpenTEAM</div>
+        <button class="drawer-close" id="drawerClose" aria-label="Close menu">✕</button>
+      </div>
+
+      <nav class="drawer-links" aria-label="Site">
+        <a href="#home" class="drawer-link">HOME</a>
+        <a href="#initiatives" class="drawer-link">INITIATIVES</a>
+        <a href="#pilots" class="drawer-link">COLLABATHONS</a>
+        <a href="#convenings" class="drawer-link">CONVENINGS</a>
+        <a href="#library" class="drawer-link">TOOLS, COMMUNITIES &amp; PLATFORMS</a>
+        <a href="#reading" class="drawer-link">WHAT WE'RE READING</a>
+        <a href="#join" class="drawer-link">JOIN</a>
+      </nav>
+
+      <div class="drawer-meta">
+        <div class="drawer-meta-title">Contact</div>
+        <a class="drawer-meta-link" href="mailto:info@openteam.community?subject=OpenTEAM%20Website%20Inquiry">info@openteam.community</a>
+      </div>
+    </div>
+  </aside>
+  <div class="scrim" id="scrim" aria-hidden="true"></div>
+
+  <main id="main">
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <div class="feature-head">A Community for growing an Agricultural Knowledge Commons</div>
+          <p class="feature-sub">
+            OpenTEAM (Open Technology Ecosystem for Agroecological Management) works with diverse agriculture communities,
+            technologists, and aligned organizations to collaboratively generate, share, and sustain agricultural knowledge to enable
+            climate resilience, food system equity, and land stewardship for future generations. Together, we advance open agricultural
+            technologies and data systems that are transparent, equitable, and regenerative.
+          </p>
+
+          <div class="hero-ctas">
+            <a class="btn primary" href="#join">Join OpenTEAM</a>
+            <a class="btn" href="#initiatives">Explore initiatives</a>
+          </div>
+
+          <div class="hero-notes">
+            <div class="note">
+              <div class="note-title">Our community</div>
+              <div class="note-body">A collaborative network putting farmers, ranchers, and land stewards at the center of agricultural innovation.</div>
+            </div>
+            <div class="note">
+              <div class="note-title">Our approach</div>
+              <div class="note-body">Building ethically, establishing sovereignty, and ensuring accessibility so knowledge can become a true commons.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="tile-grid" aria-label="Primary sections">
+            <a class="tile tile-covercrop" href="#initiatives">
+              <div class="tile-top">
+                <div class="tile-title">Our Work</div>
+                <div class="tile-arrow" aria-hidden="true">→</div>
+              </div>
+              <div class="tile-desc">Tools • Frameworks • Learning</div>
+            </a>
+
+            <a class="tile tile-mycelium" href="#convenings">
+              <div class="tile-top">
+                <div class="tile-title">Convene</div>
+                <div class="tile-arrow" aria-hidden="true">→</div>
+              </div>
+              <div class="tile-desc">In-Depths • Library • Stories</div>
+            </a>
+
+            <a class="tile tile-fieldpatterns" href="#pilots">
+              <div class="tile-top">
+                <div class="tile-title">Facilitate</div>
+                <div class="tile-arrow" aria-hidden="true">→</div>
+              </div>
+              <div class="tile-desc">Collabathons • Current work</div>
+            </a>
+
+            <a class="tile tile-malawi" href="#library">
+              <div class="tile-top">
+                <div class="tile-title">Collaborators</div>
+                <div class="tile-arrow" aria-hidden="true">→</div>
+              </div>
+              <div class="tile-desc">Allied efforts & projects</div>
+            </a>
+          </div>
+
+          <div class="hero-caption"><strong>OpenTEAM is an Evolving Ecosystem.</strong> We’re operationalizing a community-centered approach with clear pathways for participation and shared governance.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INITIATIVES -->
+    <section id="initiatives" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Our Work</h2>
+          <p>
+            Discover tools, frameworks, and knowledge developed and stewarded by our community.
+          </p>
+        </div>
+
+        <div class="cards">
+          <article class="card card-covercrop">
+            <h3>Convene</h3>
+            <p>In-Depths series and library—orientation, primers, glossary updates, and stories that make community work accessible.</p>
+            <p class="muted"><a href="https://youtube.com/playlist?list=PLnl6JeuBOQB3RZKoacQ_1CGq8ssAVgu7y&si=U3rXz8KeUxk1WvsO" target="_blank" rel="noopener">In-Depths series and library (YouTube)</a>
+          </article>
+
+          <article class="card card-mycelium">
+            <h3>Facilitate</h3>
+            <p>Collabathons and working groups that map actors, surface offers/asks, and pressure-test ideas across communities.</p>
+            <p class="muted">Structured, longer-form collaboration.</p>
+          </article>
+
+          <article class="card card-fieldpatterns">
+            <h3>Steward shared infrastructure</h3>
+            <p>Ethical technical infrastructure and practical governance patterns to reduce duplication and vendor lock-in.</p>
+            <p class="muted">Open standards and interoperability.</p>
+          </article>
+
+          <article class="card card-malawi">
+            <h3>Celebrate collaborators</h3>
+            <p>Related efforts, communities, and projects that we’re in community with—shared learning and shared momentum.</p>
+            <p class="muted">An ecosystem approach.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILOTS -->
+    <section id="pilots" class="section alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Collabathons and Current Work</h2>
+          <p>
+            Where community priorities become shared projects—testing workflows, developing templates, and publishing reusable outputs. <span class="muted">(see Ag Knowledge Concordance project/A living atlas + library to dig deeper on how we are archiving and our work to to make agricultural knowledge durable)</span>
+</p>
+        </div>
+
+        <!-- Help text bubble (moved up); Archives bubble removed -->
+        <article class="panel panel-help" aria-label="How we choose">
+          <p class="muted" style="margin:0;">
+            <strong>How we choose:</strong> As a community we decide together on focus areas that address critical challenges in agriculture —
+            field relevance & practical impact, interoperability & reuse, and stewardship & long-term maintenance.
+          </p>
+        </article>
+      </div>
+
+<div class="wg-project-cards" aria-label="Project cards">
+          <div class="wg-project-cards__head">
+            <p class="muted">Swipe or scroll to browse projects. Tap “Overview” to expand (only one card opens at a time).</p>
+          </div>
+
+          <div class="wg-project-cards__wrap">
+            <button class="wg-edge-arrow wg-edge-arrow--left" type="button" data-wg-scroll="prev" aria-label="Scroll left">‹</button>
+            <button class="wg-edge-arrow wg-edge-arrow--right" type="button" data-wg-scroll="next" aria-label="Scroll right">›</button>
+
+            <div class="wg-project-cards__rail" data-wg-rail>
+<article class="wg-project-card">
+        <header class="wg-project-card__top">
+          <div class="wg-project-card__main">
+            <h4 class="wg-project-card__name">Fair Tech Registry Collabathon</h4>
+            <p class="wg-project-card__one-liner">Co-design and collaboration activities supporting the FAIR Tech Registry.</p>
+          </div>
+          <div class="wg-project-card__meta">
+            <span class="wg-pill">Status: Active</span>
+            <span class="wg-pill">Theme: Registry</span>
+          </div>
+        </header>
+        <details class="wg-project-card__details">
+          <summary class="wg-project-card__summary">
+            <span>Overview</span><span class="wg-project-card__chev" aria-hidden="true">▾</span>
+          </summary>
+          <div class="wg-project-card__body">
+            <p>Co-design and collaboration activities supporting the FAIR Tech Registry.</p>
+            <div class="wg-project-card__links"><a href="https://openteamag.gitlab.io/codesign/fair-registry/" target="_blank" rel="noopener">Project site ↗</a><a href="https://gitlab.com/OpenTEAMAg/codesign/fair-registry" target="_blank" rel="noopener">GitLab ↗</a></div>
+          </div>
+        </details>
+      </article>
+<article class="wg-project-card">
+        <header class="wg-project-card__top">
+          <div class="wg-project-card__main">
+            <h4 class="wg-project-card__name">FAIR Tech Registry Documentation</h4>
+            <p class="wg-project-card__one-liner">Developer-oriented documentation for the FAIR Tech Registry.</p>
+          </div>
+          <div class="wg-project-card__meta">
+            <span class="wg-pill">Status: Active</span>
+            <span class="wg-pill">Theme: Docs</span>
+          </div>
+        </header>
+        <details class="wg-project-card__details">
+          <summary class="wg-project-card__summary">
+            <span>Overview</span><span class="wg-project-card__chev" aria-hidden="true">▾</span>
+          </summary>
+          <div class="wg-project-card__body">
+            <p>Developer-oriented documentation for the FAIR Tech Registry.</p>
+            <div class="wg-project-card__links"><a href="https://openteamag.gitlab.io/fair-tech-registry/devs/" target="_blank" rel="noopener">Project site ↗</a><a href="https://gitlab.com/OpenTEAMAg/fair-tech-registry" target="_blank" rel="noopener">GitLab ↗</a></div>
+          </div>
+        </details>
+      </article>
+<article class="wg-project-card">
+        <header class="wg-project-card__top">
+          <div class="wg-project-card__main">
+            <h4 class="wg-project-card__name">GLCDI Documentation</h4>
+            <p class="wg-project-card__one-liner">Documentation hub for Grazing Lands Carbon Data Initiative.</p>
+          </div>
+          <div class="wg-project-card__meta">
+            <span class="wg-pill">Status: Active</span>
+            <span class="wg-pill">Theme: Carbon data</span>
+          </div>
+        </header>
+        <details class="wg-project-card__details">
+          <summary class="wg-project-card__summary">
+            <span>Overview</span><span class="wg-project-card__chev" aria-hidden="true">▾</span>
+          </summary>
+          <div class="wg-project-card__body">
+            <p>Documentation hub for Grazing Lands Carbon Data Initiative.</p>
+            <div class="wg-project-card__links"><a href="https://openteamag.gitlab.io/codesign/grazingdata/" target="_blank" rel="noopener">Project site ↗</a><a href="https://gitlab.com/OpenTEAMAg/codesign/grazingdata" target="_blank" rel="noopener">GitLab ↗</a></div>
+          </div>
+        </details>
+      </article>
+<article class="wg-project-card">
+        <header class="wg-project-card__top">
+          <div class="wg-project-card__main">
+            <h4 class="wg-project-card__name">Agricultural Data Use Documents</h4>
+            <p class="wg-project-card__one-liner">Ag data use agreements and related reference documents.</p>
+          </div>
+          <div class="wg-project-card__meta">
+            <span class="wg-pill">Status: Active</span>
+            <span class="wg-pill">Theme: Agreements</span>
+          </div>
+        </header>
+        <details class="wg-project-card__details">
+          <summary class="wg-project-card__summary">
+            <span>Overview</span><span class="wg-project-card__chev" aria-hidden="true">▾</span>
+          </summary>
+          <div class="wg-project-card__body">
+            <p>Ag data use agreements and related reference documents.</p>
+            <div class="wg-project-card__links"><a href="https://openteam-agreements.community/" target="_blank" rel="noopener">Project site ↗</a><a href="https://gitlab.com/OpenTEAMAg/agreements" target="_blank" rel="noopener">GitLab ↗</a></div>
+          </div>
+        </details>
+      </article>
+<article class="wg-project-card">
+        <header class="wg-project-card__top">
+          <div class="wg-project-card__main">
+            <h4 class="wg-project-card__name">Code of Conduct</h4>
+            <p class="wg-project-card__one-liner">Community expectations and participation guidelines.</p>
+          </div>
+          <div class="wg-project-card__meta">
+            <span class="wg-pill">Status: Active</span>
+            <span class="wg-pill">Theme: Governance</span>
+          </div>
+        </header>
+        <details class="wg-project-card__details">
+          <summary class="wg-project-card__summary">
+            <span>Overview</span><span class="wg-project-card__chev" aria-hidden="true">▾</span>
+          </summary>
+          <div class="wg-project-card__body">
+            <p>Community expectations and participation guidelines.</p>
+            <div class="wg-project-card__links"><a href="https://openteamag.gitlab.io/codesign/code-of-conduct/" target="_blank" rel="noopener">Project site ↗</a><a href="https://gitlab.com/OpenTEAMAg/codesign/code-of-conduct" target="_blank" rel="noopener">GitLab ↗</a></div>
+          </div>
+        </details>
+      </article>
+<article class="wg-project-card">
+        <header class="wg-project-card__top">
+          <div class="wg-project-card__main">
+            <h4 class="wg-project-card__name">Marketplace Working Group</h4>
+            <p class="wg-project-card__one-liner">Working group charter, glossary, and shared framing for marketplace efforts.</p>
+          </div>
+          <div class="wg-project-card__meta">
+            <span class="wg-pill">Status: Active</span>
+            <span class="wg-pill">Theme: Working group</span>
+          </div>
+        </header>
+        <details class="wg-project-card__details">
+          <summary class="wg-project-card__summary">
+            <span>Overview</span><span class="wg-project-card__chev" aria-hidden="true">▾</span>
+          </summary>
+          <div class="wg-project-card__body">
+            <p>Working group charter, glossary, and shared framing for marketplace efforts.</p>
+            <div class="wg-project-card__links"><a href="https://openteamag.gitlab.io/codesign/markets/" target="_blank" rel="noopener">Project site ↗</a><a href="https://gitlab.com/OpenTEAMAg/codesign/markets" target="_blank" rel="noopener">GitLab ↗</a></div>
+          </div>
+        </details>
+      </article>
+<article class="wg-project-card">
+        <header class="wg-project-card__top">
+          <div class="wg-project-card__main">
+            <h4 class="wg-project-card__name">PCSC farmOS Module</h4>
+            <p class="wg-project-card__one-liner">Project space for a farmOS module and related implementation notes.</p>
+          </div>
+          <div class="wg-project-card__meta">
+            <span class="wg-pill">Status: Active</span>
+            <span class="wg-pill">Theme: farmOS</span>
+          </div>
+        </header>
+        <details class="wg-project-card__details">
+          <summary class="wg-project-card__summary">
+            <span>Overview</span><span class="wg-project-card__chev" aria-hidden="true">▾</span>
+          </summary>
+          <div class="wg-project-card__body">
+            <p>Project space for a farmOS module and related implementation notes.</p>
+            <div class="wg-project-card__links"><a href="https://openteamag.gitlab.io/codesign/pcsc/" target="_blank" rel="noopener">Project site ↗</a><a href="https://gitlab.com/OpenTEAMAg/codesign/pcsc" target="_blank" rel="noopener">GitLab ↗</a></div>
+          </div>
+        </details>
+      </article>
+<article class="wg-project-card">
+        <header class="wg-project-card__top">
+          <div class="wg-project-card__main">
+            <h4 class="wg-project-card__name">Northeast Grazing and Soil Carbon Network</h4>
+            <p class="wg-project-card__one-liner">Network hub for grazing and soil carbon collaboration materials.</p>
+          </div>
+          <div class="wg-project-card__meta">
+            <span class="wg-pill">Status: Active</span>
+            <span class="wg-pill">Theme: Soil carbon</span>
+          </div>
+        </header>
+        <details class="wg-project-card__details">
+          <summary class="wg-project-card__summary">
+            <span>Overview</span><span class="wg-project-card__chev" aria-hidden="true">▾</span>
+          </summary>
+          <div class="wg-project-card__body">
+            <p>Network hub for grazing and soil carbon collaboration materials.</p>
+            <div class="wg-project-card__links"><a href="https://openteamag.gitlab.io/codesign/grazing-SC-network/" target="_blank" rel="noopener">Project site ↗</a><a href="https://gitlab.com/OpenTEAMAg/codesign/grazing-SC-network" target="_blank" rel="noopener">GitLab ↗</a></div>
+          </div>
+        </details>
+      </article>
+<article class="wg-project-card">
+        <header class="wg-project-card__top">
+          <div class="wg-project-card__main">
+            <h4 class="wg-project-card__name">Ag Data Wallet</h4>
+            <p class="wg-project-card__one-liner">Project site for Agricultural Data Wallet materials and outcomes.</p>
+          </div>
+          <div class="wg-project-card__meta">
+            <span class="wg-pill">Status: Active</span>
+            <span class="wg-pill">Theme: Data tools</span>
+          </div>
+        </header>
+        <details class="wg-project-card__details">
+          <summary class="wg-project-card__summary">
+            <span>Overview</span><span class="wg-project-card__chev" aria-hidden="true">▾</span>
+          </summary>
+          <div class="wg-project-card__body">
+            <p>Project site for Agricultural Data Wallet materials and outcomes.</p>
+            <div class="wg-project-card__links"><a href="https://openteamag.gitlab.io/agricultural-data-wallet/" target="_blank" rel="noopener">Project site ↗</a><a href="https://gitlab.com/OpenTEAMAg/ag-data-wallet" target="_blank" rel="noopener">GitLab ↗</a></div>
+          </div>
+        </details>
+      </article>
+<article class="wg-project-card">
+        <header class="wg-project-card__top">
+          <div class="wg-project-card__main">
+            <h4 class="wg-project-card__name">OpenTEAM Convention</h4>
+            <p class="wg-project-card__one-liner">Repository folder for OpenTEAM Convention materials.</p>
+          </div>
+          <div class="wg-project-card__meta">
+            <span class="wg-pill">Status: Active</span>
+            <span class="wg-pill">Theme: Governance</span>
+          </div>
+        </header>
+        <details class="wg-project-card__details">
+          <summary class="wg-project-card__summary">
+            <span>Overview</span><span class="wg-project-card__chev" aria-hidden="true">▾</span>
+          </summary>
+          <div class="wg-project-card__body">
+            <p>Repository folder for OpenTEAM Convention materials.</p>
+            <div class="wg-project-card__links"><a href="https://gitlab.com/OpenTEAMAg/ag-data-wallet/openteam-convention" target="_blank" rel="noopener">GitLab ↗</a></div>
+          </div>
+        </details>
+      </article>
+<article class="wg-project-card">
+        <header class="wg-project-card__top">
+          <div class="wg-project-card__main">
+            <h4 class="wg-project-card__name">Documentation</h4>
+            <p class="wg-project-card__one-liner">Top-level documentation repositories and related assets.</p>
+          </div>
+          <div class="wg-project-card__meta">
+            <span class="wg-pill">Status: Active</span>
+            <span class="wg-pill">Theme: Docs</span>
+          </div>
+        </header>
+        <details class="wg-project-card__details">
+          <summary class="wg-project-card__summary">
+            <span>Overview</span><span class="wg-project-card__chev" aria-hidden="true">▾</span>
+          </summary>
+          <div class="wg-project-card__body">
+            <p>Top-level documentation repositories and related assets.</p>
+            <div class="wg-project-card__links"><a href="https://gitlab.com/OpenTEAMAg/documentation" target="_blank" rel="noopener">GitLab ↗</a></div>
+          </div>
+        </details>
+      </article>
+<article class="wg-project-card">
+        <header class="wg-project-card__top">
+          <div class="wg-project-card__main">
+            <h4 class="wg-project-card__name">Feedback</h4>
+            <p class="wg-project-card__one-liner">Folder for feedback workflows, issues, and inputs.</p>
+          </div>
+          <div class="wg-project-card__meta">
+            <span class="wg-pill">Status: Active</span>
+            <span class="wg-pill">Theme: Feedback</span>
+          </div>
+        </header>
+        <details class="wg-project-card__details">
+          <summary class="wg-project-card__summary">
+            <span>Overview</span><span class="wg-project-card__chev" aria-hidden="true">▾</span>
+          </summary>
+          <div class="wg-project-card__body">
+            <p>Folder for feedback workflows, issues, and inputs.</p>
+            <div class="wg-project-card__links"><a href="https://gitlab.com/OpenTEAMAg/feedback" target="_blank" rel="noopener">GitLab ↗</a></div>
+          </div>
+        </details>
+      </article>
+<article class="wg-project-card">
+        <header class="wg-project-card__top">
+          <div class="wg-project-card__main">
+            <h4 class="wg-project-card__name">USDA Cooperative Agreements</h4>
+            <p class="wg-project-card__one-liner">Folder for cooperative agreement materials and related project work.</p>
+          </div>
+          <div class="wg-project-card__meta">
+            <span class="wg-pill">Status: Active</span>
+            <span class="wg-pill">Theme: Agreements</span>
+          </div>
+        </header>
+        <details class="wg-project-card__details">
+          <summary class="wg-project-card__summary">
+            <span>Overview</span><span class="wg-project-card__chev" aria-hidden="true">▾</span>
+          </summary>
+          <div class="wg-project-card__body">
+            <p>Folder for cooperative agreement materials and related project work.</p>
+            <div class="wg-project-card__links"><a href="https://gitlab.com/OpenTEAMAg/usda-cooperative-agreements" target="_blank" rel="noopener">GitLab ↗</a></div>
+          </div>
+        </details>
+      </article>
+            </div>
+
+            <div class="wg-rail-fade wg-rail-fade--left" aria-hidden="true"></div>
+            <div class="wg-rail-fade wg-rail-fade--right" aria-hidden="true"></div>
+          </div>
+        </div>
+
+    </section>
+
+    <!-- CONVENINGS -->
+    <section id="convenings" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Convenings</h2>
+          <p>
+            Community calls, demos, and working sessions that keep tools aligned with practice and move shared work forward.
+          </p>
+        </div>
+
+        <div class="events">
+          <div class="event">
+            <div class="event-date">
+              <div class="event-month"><span class="event-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="3"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a3 3 0 0 1 0 5.74"/></svg></span>JOIN</div>
+              <div class="event-day">•</div>
+            </div>
+            <div class="event-body">
+              <h3>Community calls</h3>
+              <p class="muted">Connect with a collaborative network and shape priorities together.</p>
+            </div>
+          </div>
+
+          <div class="event">
+            <div class="event-date">
+              <div class="event-month"><span class="event-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 1 1.4 0l1.6 1.6a1 1 0 0 1 0 1.4l-8.8 8.8L6 20l.5-3.9 8.2-8.2z"/><path d="M12 20h9"/></svg></span>BUILD</div>
+              <div class="event-day">•</div>
+            </div>
+            <div class="event-body">
+              <h3>Collabathons</h3>
+              <p class="muted">Structured collaboration to map needs, test ideas, and publish outputs.</p>
+            </div>
+          </div>
+
+          <div class="event">
+            <div class="event-date">
+              <div class="event-month"><span class="event-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 3.9"/><path d="M15.4 6.6L8.6 10.5"/></svg></span>SHARE</div>
+              <div class="event-day">•</div>
+            </div>
+            <div class="event-body">
+              <h3>Demos & learning sessions</h3>
+              <p class="muted">Show what’s working and document what’s learned.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LIBRARY -->
+    <section id="library" class="section alt">
+  <div class="container">
+<div class="tcp-scroller" aria-label="Tool, Community, and Platform cards">
+        <div class="section-head">
+          <h2>Tool, Community, and Platform</h2>
+          <p>Communities, platforms, tools, projects, and networks we’re in community with—shared learning and shared momentum.</p>
+        </div>
+
+        <div class="wg-project-cards__wrap">
+          <button class="wg-edge-arrow wg-edge-arrow--left" type="button" data-tcp-scroll="prev" aria-label="Scroll left">‹</button>
+          <button class="wg-edge-arrow wg-edge-arrow--right" type="button" data-tcp-scroll="next" aria-label="Scroll right">›</button>
+
+          <div class="tcp-rail" data-tcp-rail>
+<article class="tcp-card">
+        <a class="tcp-card__link" href="https://www.hylo.com/" target="_blank" rel="noopener">
+          <div class="tcp-card__top">
+            <img class="tcp-card__logo" src="https://www.google.com/s2/favicons?domain=www.hylo.com&sz=64" alt="" loading="lazy" />
+            <div class="tcp-card__meta">
+              <div class="tcp-card__name">Hylo</div>
+              <div class="tcp-card__tag">Community platform</div>
+            </div>
+            <div class="tcp-card__arrow" aria-hidden="true">↗</div>
+          </div>
+        </a>
+      </article>
+<article class="tcp-card">
+        <a class="tcp-card__link" href="https://surveystack.io/" target="_blank" rel="noopener">
+          <div class="tcp-card__top">
+            <img class="tcp-card__logo" src="https://www.google.com/s2/favicons?domain=surveystack.io&sz=64" alt="" loading="lazy" />
+            <div class="tcp-card__meta">
+              <div class="tcp-card__name">Survey Stack</div>
+              <div class="tcp-card__tag">Data collection platform</div>
+            </div>
+            <div class="tcp-card__arrow" aria-hidden="true">↗</div>
+          </div>
+        </a>
+      </article>
+<article class="tcp-card">
+        <a class="tcp-card__link" href="https://openfoodnetwork.org/" target="_blank" rel="noopener">
+          <div class="tcp-card__top">
+            <img class="tcp-card__logo" src="https://www.google.com/s2/favicons?domain=openfoodnetwork.org&sz=64" alt="" loading="lazy" />
+            <div class="tcp-card__meta">
+              <div class="tcp-card__name">Open Food Network</div>
+              <div class="tcp-card__tag">Community & platform</div>
+            </div>
+            <div class="tcp-card__arrow" aria-hidden="true">↗</div>
+          </div>
+        </a>
+      </article>
+<article class="tcp-card">
+        <a class="tcp-card__link" href="https://indigidao.org/" target="_blank" rel="noopener">
+          <div class="tcp-card__top">
+            <img class="tcp-card__logo" src="https://www.google.com/s2/favicons?domain=indigidao.org&sz=64" alt="" loading="lazy" />
+            <div class="tcp-card__meta">
+              <div class="tcp-card__name">IndigiDAO</div>
+              <div class="tcp-card__tag">Community governance</div>
+            </div>
+            <div class="tcp-card__arrow" aria-hidden="true">↗</div>
+          </div>
+        </a>
+      </article>
+<article class="tcp-card">
+        <a class="tcp-card__link" href="https://openhardware.science/" target="_blank" rel="noopener">
+          <div class="tcp-card__top">
+            <img class="tcp-card__logo" src="https://www.google.com/s2/favicons?domain=openhardware.science&sz=64" alt="" loading="lazy" />
+            <div class="tcp-card__meta">
+              <div class="tcp-card__name">GOSH</div>
+              <div class="tcp-card__tag">Open hardware community</div>
+            </div>
+            <div class="tcp-card__arrow" aria-hidden="true">↗</div>
+          </div>
+        </a>
+      </article>
+<article class="tcp-card">
+        <a class="tcp-card__link" href="https://www.openenvironmentaldata.org/" target="_blank" rel="noopener">
+          <div class="tcp-card__top">
+            <img class="tcp-card__logo" src="https://www.google.com/s2/favicons?domain=www.openenvironmentaldata.org&sz=64" alt="" loading="lazy" />
+            <div class="tcp-card__meta">
+              <div class="tcp-card__name">Open Environmental Data Project</div>
+              <div class="tcp-card__tag">Data commons community</div>
+            </div>
+            <div class="tcp-card__arrow" aria-hidden="true">↗</div>
+          </div>
+        </a>
+      </article>
+<article class="tcp-card">
+        <a class="tcp-card__link" href="https://farmhack.org/" target="_blank" rel="noopener">
+          <div class="tcp-card__top">
+            <img class="tcp-card__logo" src="https://www.google.com/s2/favicons?domain=farmhack.org&sz=64" alt="" loading="lazy" />
+            <div class="tcp-card__meta">
+              <div class="tcp-card__name">FarmHack</div>
+              <div class="tcp-card__tag">Open-source farming community</div>
+            </div>
+            <div class="tcp-card__arrow" aria-hidden="true">↗</div>
+          </div>
+        </a>
+      </article>
+<article class="tcp-card">
+        <a class="tcp-card__link" href="https://agricultural-knowledge-concordance.github.io/Ag-Knowledge-Concordance/" target="_blank" rel="noopener">
+          <div class="tcp-card__top">
+            <img class="tcp-card__logo" src="https://www.google.com/s2/favicons?domain=agricultural-knowledge-concordance.github.io&sz=64" alt="" loading="lazy" />
+            <div class="tcp-card__meta">
+              <div class="tcp-card__name">Ag Knowledge Concordance</div>
+              <div class="tcp-card__tag">Living atlas + library</div>
+            </div>
+            <div class="tcp-card__arrow" aria-hidden="true">↗</div>
+          </div>
+        </a>
+      </article>
+<article class="tcp-card">
+        <a class="tcp-card__link" href="https://www.betterdealfordata.org/" target="_blank" rel="noopener">
+          <div class="tcp-card__top">
+            <img class="tcp-card__logo" src="https://www.google.com/s2/favicons?domain=www.betterdealfordata.org&sz=64" alt="" loading="lazy" />
+            <div class="tcp-card__meta">
+              <div class="tcp-card__name">Better Deal for Data</div>
+              <div class="tcp-card__tag">Project</div>
+            </div>
+            <div class="tcp-card__arrow" aria-hidden="true">↗</div>
+          </div>
+        </a>
+      </article>
+<article class="tcp-card">
+        <a class="tcp-card__link" href="https://farmos.org/" target="_blank" rel="noopener">
+          <div class="tcp-card__top">
+            <img class="tcp-card__logo" src="https://www.google.com/s2/favicons?domain=farmos.org&sz=64" alt="" loading="lazy" />
+            <div class="tcp-card__meta">
+              <div class="tcp-card__name">farmOS</div>
+              <div class="tcp-card__tag">Tool</div>
+            </div>
+            <div class="tcp-card__arrow" aria-hidden="true">↗</div>
+          </div>
+        </a>
+      </article>
+<article class="tcp-card">
+        <a class="tcp-card__link" href="https://github.com/search?q=float+farm&type=repositories" target="_blank" rel="noopener">
+          <div class="tcp-card__top">
+            <img class="tcp-card__logo" src="https://www.google.com/s2/favicons?domain=github.com&sz=64" alt="" loading="lazy" />
+            <div class="tcp-card__meta">
+              <div class="tcp-card__name">Float</div>
+              <div class="tcp-card__tag">Tool / code</div>
+            </div>
+            <div class="tcp-card__arrow" aria-hidden="true">↗</div>
+          </div>
+        </a>
+      </article>
+<article class="tcp-card">
+        <a class="tcp-card__link" href="https://litefarm.org/" target="_blank" rel="noopener">
+          <div class="tcp-card__top">
+            <img class="tcp-card__logo" src="https://www.google.com/s2/favicons?domain=litefarm.org&sz=64" alt="" loading="lazy" />
+            <div class="tcp-card__meta">
+              <div class="tcp-card__name">LiteFarm</div>
+              <div class="tcp-card__tag">Tool</div>
+            </div>
+            <div class="tcp-card__arrow" aria-hidden="true">↗</div>
+          </div>
+        </a>
+      </article>
+<article class="tcp-card">
+        <a class="tcp-card__link" href="https://aggateway.org/" target="_blank" rel="noopener">
+          <div class="tcp-card__top">
+            <img class="tcp-card__logo" src="https://www.google.com/s2/favicons?domain=aggateway.org&sz=64" alt="" loading="lazy" />
+            <div class="tcp-card__meta">
+              <div class="tcp-card__name">Modus / AgGateway</div>
+              <div class="tcp-card__tag">Network</div>
+            </div>
+            <div class="tcp-card__arrow" aria-hidden="true">↗</div>
+          </div>
+        </a>
+      </article>
+<article class="tcp-card">
+        <a class="tcp-card__link" href="https://goatech.org" target="_blank" rel="noopener">
+          <div class="tcp-card__top">
+            <img class="tcp-card__logo" src="https://www.google.com/s2/favicons?domain=goatech.org&sz=64" alt="" loading="lazy" />
+            <div class="tcp-card__meta">
+              <div class="tcp-card__name">GOAT</div>
+              <div class="tcp-card__tag">Tool / network</div>
+            </div>
+            <div class="tcp-card__arrow" aria-hidden="true">↗</div>
+          </div>
+        </a>
+      </article>
+          </div>
+
+          <div class="wg-rail-fade wg-rail-fade--left" aria-hidden="true"></div>
+          <div class="wg-rail-fade wg-rail-fade--right" aria-hidden="true"></div>
+        </div>
+      </div>
+  </div>
+</section>
+
+<section id="reading" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>What we’re reading</h2>
+          <p>A shared reading list curated by the OpenTEAM community. Browse the live list and suggest additions.</p>
+          <div style="margin-top: 12px;">
+            <a class="btn small" href="https://superficial-pair-ad3.notion.site/2ab292de9ffa816691d2e8840f3d6c9e?v=2ab292de9ffa81d5b4ae000c4132d761" target="_blank" rel="noopener">Open the reading list</a>
+          </div>
+        </div>
+
+        <div class="split">
+          <article class="panel">
+            <h3>Selected highlights</h3>
+            <ul>
+              <li>Selections will appear here as the list is published for web display.</li>
+              <li>Use the button above to view the current list.</li>
+            </ul>
+          </article>
+          <article class="panel">
+            <h3>Suggest something</h3>
+            <p>We’re building a shared library of essays, tools, and case studies that support farmer-led, regenerative technology development.</p>
+            <a class="btn small" href="mailto:info@openteam.community?subject=OpenTEAM%20-%20Reading%20List%20Suggestion">Email a suggestion</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+<section id="join" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Join</h2>
+          <p>Bring your experience, your tools, your questions, and your needs. We’ll build the commons together.</p>
+        </div>
+
+        <div class="cards two">
+          <article class="card card-covercrop">
+            <h3>Join a community call</h3>
+            <p>Stay connected and help shape OpenTEAM’s priorities and working groups.</p>
+            <a class="btn small" href="mailto:info@openteam.community?subject=OpenTEAM%20-%20Community%20Call">Email for next call</a>
+          </article>
+
+          <article class="card card-malawi">
+            <h3>Partner or propose a working group</h3>
+            <p>Bring a pilot idea, integration need, or stewardship challenge and collaborate with the community.</p>
+            <a class="btn small" href="mailto:info@openteam.community?subject=OpenTEAM%20-%20Working%20Group%20Proposal">Email to propose</a>
+          </article>
+        </div>
+
+        <div class="callout">
+          <div class="callout-title">Institutional home</div>
+          <div class="callout-body">OpenTEAM is a fiscally sponsored project of Raft Foundation Inc, a 501(c)(3).
+          <div style="margin-top: 14px;">
+            <div style="font-weight:600;">Attributions</div>
+            <div style="margin-top:6px; color: rgba(43,43,43,0.78);">
+              We extend our gratitude to all those who have contributed their time, expertise, and resources to building OpenTEAM's knowledge commons.
+              OpenTEAM's work is made possible through the support and partnership of numerous organizations and individuals committed to advancing regenerative agriculture through collaborative technology development. Want your organization listed? Add an entry through onboarding (coming soon) or contact the team.
+            </div>
+            <div class="attr-scroller" aria-label="Attributions">
+              <p class="muted" style="margin: 10px 0 8px 0;">
+                Inspired by the attribution style of the Open Environmental Data Project.
+              </p>
+
+              <div class="wg-project-cards__wrap">
+                <button class="wg-edge-arrow wg-edge-arrow--left" type="button" data-attr-scroll="prev" aria-label="Scroll left">‹</button>
+                <button class="wg-edge-arrow wg-edge-arrow--right" type="button" data-attr-scroll="next" aria-label="Scroll right">›</button>
+
+                <div class="attr-rail" data-attr-rail>
+<article class="attr-card">
+        <a class="attr-card__link" href="https://11thhourproject.org/" target="_blank" rel="noopener">
+          <img class="attr-card__logo" src="https://www.google.com/s2/favicons?domain=11thhourproject.org&sz=64" alt="" loading="lazy" />
+          <div class="attr-card__name">11th Hour Project</div>
+          <div class="attr-card__arrow" aria-hidden="true">↗</div>
+        </a>
+      </article>
+<article class="attr-card">
+        <a class="attr-card__link" href="https://noregretsfoundation.org/" target="_blank" rel="noopener">
+          <img class="attr-card__logo" src="https://www.google.com/s2/favicons?domain=noregretsfoundation.org&sz=64" alt="" loading="lazy" />
+          <div class="attr-card__name">No Regrets Foundation</div>
+          <div class="attr-card__arrow" aria-hidden="true">↗</div>
+        </a>
+      </article>
+<article class="attr-card">
+        <a class="attr-card__link" href="https://techmatters.org/" target="_blank" rel="noopener">
+          <img class="attr-card__logo" src="https://www.google.com/s2/favicons?domain=techmatters.org&sz=64" alt="" loading="lazy" />
+          <div class="attr-card__name">Tech Matters</div>
+          <div class="attr-card__arrow" aria-hidden="true">↗</div>
+        </a>
+      </article>
+<article class="attr-card">
+        <a class="attr-card__link" href="https://farmhack.org/" target="_blank" rel="noopener">
+          <img class="attr-card__logo" src="https://www.google.com/s2/favicons?domain=farmhack.org&sz=64" alt="" loading="lazy" />
+          <div class="attr-card__name">FarmHack</div>
+          <div class="attr-card__arrow" aria-hidden="true">↗</div>
+        </a>
+      </article>
+<article class="attr-card">
+        <a class="attr-card__link" href="https://pasafarming.org/" target="_blank" rel="noopener">
+          <img class="attr-card__logo" src="https://www.google.com/s2/favicons?domain=pasafarming.org&sz=64" alt="" loading="lazy" />
+          <div class="attr-card__name">PASA</div>
+          <div class="attr-card__arrow" aria-hidden="true">↗</div>
+        </a>
+      </article>
+<article class="attr-card">
+        <a class="attr-card__link" href="https://goatech.org/" target="_blank" rel="noopener">
+          <img class="attr-card__logo" src="https://www.google.com/s2/favicons?domain=goatech.org&sz=64" alt="" loading="lazy" />
+          <div class="attr-card__name">GOAT</div>
+          <div class="attr-card__arrow" aria-hidden="true">↗</div>
+        </a>
+      </article>
+<article class="attr-card">
+        <a class="attr-card__link" href="https://caneyforkfarmtn.com/" target="_blank" rel="noopener">
+          <img class="attr-card__logo" src="https://www.google.com/s2/favicons?domain=caneyforkfarmtn.com&sz=64" alt="" loading="lazy" />
+          <div class="attr-card__name">Canney Fork Farm</div>
+          <div class="attr-card__arrow" aria-hidden="true">↗</div>
+        </a>
+      </article>
+<article class="attr-card">
+        <a class="attr-card__link" href="https://paicinesranch.com/" target="_blank" rel="noopener">
+          <img class="attr-card__logo" src="https://www.google.com/s2/favicons?domain=paicinesranch.com&sz=64" alt="" loading="lazy" />
+          <div class="attr-card__name">Paicines Ranch</div>
+          <div class="attr-card__arrow" aria-hidden="true">↗</div>
+        </a>
+      </article>
+<article class="attr-card">
+        <a class="attr-card__link" href="https://pointblue.org/" target="_blank" rel="noopener">
+          <img class="attr-card__logo" src="https://www.google.com/s2/favicons?domain=pointblue.org&sz=64" alt="" loading="lazy" />
+          <div class="attr-card__name">Point Blue Conservation</div>
+          <div class="attr-card__arrow" aria-hidden="true">↗</div>
+        </a>
+      </article>
+<article class="attr-card">
+        <a class="attr-card__link" href="https://www.icfoods.com/" target="_blank" rel="noopener">
+          <img class="attr-card__logo" src="https://www.google.com/s2/favicons?domain=www.icfoods.com&sz=64" alt="" loading="lazy" />
+          <div class="attr-card__name">IC Foods</div>
+          <div class="attr-card__arrow" aria-hidden="true">↗</div>
+        </a>
+      </article>
+<article class="attr-card">
+        <a class="attr-card__link" href="https://www.ubc.ca/" target="_blank" rel="noopener">
+          <img class="attr-card__logo" src="https://www.google.com/s2/favicons?domain=www.ubc.ca&sz=64" alt="" loading="lazy" />
+          <div class="attr-card__name">UBC</div>
+          <div class="attr-card__arrow" aria-hidden="true">↗</div>
+        </a>
+      </article>
+<article class="attr-card">
+        <a class="attr-card__link" href="https://foundationfar.org/" target="_blank" rel="noopener">
+          <img class="attr-card__logo" src="https://www.google.com/s2/favicons?domain=foundationfar.org&sz=64" alt="" loading="lazy" />
+          <div class="attr-card__name">FFAR</div>
+          <div class="attr-card__arrow" aria-hidden="true">↗</div>
+        </a>
+      </article>
+<article class="attr-card">
+        <a class="attr-card__link" href="https://www.terra-genesis.com/" target="_blank" rel="noopener">
+          <img class="attr-card__logo" src="https://www.google.com/s2/favicons?domain=www.terra-genesis.com&sz=64" alt="" loading="lazy" />
+          <div class="attr-card__name">Terra Genesis</div>
+          <div class="attr-card__arrow" aria-hidden="true">↗</div>
+        </a>
+      </article>
+<article class="attr-card">
+        <a class="attr-card__link" href="https://www.regen.network/" target="_blank" rel="noopener">
+          <img class="attr-card__logo" src="https://www.google.com/s2/favicons?domain=www.regen.network&sz=64" alt="" loading="lazy" />
+          <div class="attr-card__name">Regen Network</div>
+          <div class="attr-card__arrow" aria-hidden="true">↗</div>
+        </a>
+      </article>
+<article class="attr-card">
+        <a class="attr-card__link" href="https://regenfoundation.org/" target="_blank" rel="noopener">
+          <img class="attr-card__logo" src="https://www.google.com/s2/favicons?domain=regenfoundation.org&sz=64" alt="" loading="lazy" />
+          <div class="attr-card__name">Regen Foundation</div>
+          <div class="attr-card__arrow" aria-hidden="true">↗</div>
+        </a>
+      </article>
+<article class="attr-card">
+        <a class="attr-card__link" href="https://quiviracoalition.org/" target="_blank" rel="noopener">
+          <img class="attr-card__logo" src="https://www.google.com/s2/favicons?domain=quiviracoalition.org&sz=64" alt="" loading="lazy" />
+          <div class="attr-card__name">Quivira Coalition</div>
+          <div class="attr-card__arrow" aria-hidden="true">↗</div>
+        </a>
+      </article>
+<article class="attr-card">
+        <a class="attr-card__link" href="https://regenscore.com/" target="_blank" rel="noopener">
+          <img class="attr-card__logo" src="https://www.google.com/s2/favicons?domain=regenscore.com&sz=64" alt="" loading="lazy" />
+          <div class="attr-card__name">Regen Score</div>
+          <div class="attr-card__arrow" aria-hidden="true">↗</div>
+        </a>
+      </article>
+<article class="attr-card">
+        <a class="attr-card__link" href="https://terraethics.com/" target="_blank" rel="noopener">
+          <img class="attr-card__logo" src="https://www.google.com/s2/favicons?domain=terraethics.com&sz=64" alt="" loading="lazy" />
+          <div class="attr-card__name">Terra Ethics</div>
+          <div class="attr-card__arrow" aria-hidden="true">↗</div>
+        </a>
+      </article>
+<article class="attr-card">
+        <a class="attr-card__link" href="https://www.terren.co/" target="_blank" rel="noopener">
+          <img class="attr-card__logo" src="https://www.google.com/s2/favicons?domain=www.terren.co&sz=64" alt="" loading="lazy" />
+          <div class="attr-card__name">Terren Collective</div>
+          <div class="attr-card__arrow" aria-hidden="true">↗</div>
+        </a>
+      </article>
+<article class="attr-card">
+        <a class="attr-card__link" href="https://www.zerofoodprint.org/" target="_blank" rel="noopener">
+          <img class="attr-card__logo" src="https://www.google.com/s2/favicons?domain=www.zerofoodprint.org&sz=64" alt="" loading="lazy" />
+          <div class="attr-card__name">Zero Food Print</div>
+          <div class="attr-card__arrow" aria-hidden="true">↗</div>
+        </a>
+      </article>
+<article class="attr-card">
+        <a class="attr-card__link" href="https://openfoodnetwork.org/" target="_blank" rel="noopener">
+          <img class="attr-card__logo" src="https://www.google.com/s2/favicons?domain=openfoodnetwork.org&sz=64" alt="" loading="lazy" />
+          <div class="attr-card__name">Open Food Network</div>
+          <div class="attr-card__arrow" aria-hidden="true">↗</div>
+        </a>
+      </article>
+<article class="attr-card">
+        <a class="attr-card__link" href="https://ctic.org/" target="_blank" rel="noopener">
+          <img class="attr-card__logo" src="https://www.google.com/s2/favicons?domain=ctic.org&sz=64" alt="" loading="lazy" />
+          <div class="attr-card__name">CTIC</div>
+          <div class="attr-card__arrow" aria-hidden="true">↗</div>
+        </a>
+      </article>
+                </div>
+
+                <div class="wg-rail-fade wg-rail-fade--left" aria-hidden="true"></div>
+                <div class="wg-rail-fade wg-rail-fade--right" aria-hidden="true"></div>
+              </div>
+            </div>
+          </div>
+</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="assets/openteam_logo.svg" alt="OpenTEAM logo" class="footer-logo" />
+        <div>
+          <div class="footer-title">OpenTEAM</div>
+          <div class="footer-subtitle">Open Technology Ecosystem for Agricultural Management</div>
+          <div class="footer-meta">© <span id="year"></span> OpenTEAM — Built for GitLab Pages / GitHub Pages</div>
+          <div class="footer-meta small">Design attribution: inspired by Open Environmental Data Project (openenvironmentaldata.org).</div>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#initiatives">Our Work</a>
+        <a href="#pilots">Collabathons</a>
+        <a href="#convenings">Convenings</a>
+        <a href="#library">Library</a>
+        <a href="#reading">What we’re reading</a>
+        <a href="#join">Join</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
